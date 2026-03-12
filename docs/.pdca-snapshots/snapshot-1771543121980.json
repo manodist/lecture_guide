@@ -1,0 +1,865 @@
+{
+  "timestamp": "2026-02-19T23:18:41.978Z",
+  "reason": "compaction",
+  "status": {
+    "version": "2.0",
+    "lastUpdated": "2026-02-19T23:07:29.474Z",
+    "activeFeatures": [
+      "lecture_guide",
+      "api",
+      "A4"
+    ],
+    "primaryFeature": "lecture_guide",
+    "features": {
+      "lecture_guide": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-14T23:10:07.976Z",
+          "lastUpdated": "2026-02-19T23:07:29.474Z"
+        },
+        "lastFile": "c:\\Users\\manod\\antigravity\\lecture_guide\\src\\lib\\gemini.ts"
+      },
+      "api": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-15T22:16:12.398Z",
+          "lastUpdated": "2026-02-15T22:21:01.073Z"
+        },
+        "lastFile": "c:\\Users\\manod\\antigravity\\lecture_guide\\api\\ai-proxy.ts"
+      },
+      "A4": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-02-19T17:13:33.782Z",
+          "lastUpdated": "2026-02-19T17:48:03.113Z"
+        },
+        "lastFile": "c:\\Users\\manod\\antigravity\\lecture_guide\\src\\components\\handout\\A4\\A4Header.tsx"
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-02-14T23:06:24.033Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-02-19T23:07:29.474Z"
+    },
+    "history": [
+      {
+        "timestamp": "2026-02-14T23:10:07.976Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:12:20.021Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:13:26.155Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:14:45.581Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:16:00.555Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:16:10.970Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:16:22.129Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:16:59.616Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:17:08.413Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:18:00.956Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:18:10.731Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:18:23.756Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:21:04.817Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:21:37.798Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:21:54.080Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:22:07.356Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:24:24.342Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:25:27.412Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:27:47.133Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:27:56.235Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:28:19.059Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:28:38.861Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:28:50.752Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:29:05.946Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:29:52.318Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:31:53.516Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:32:10.033Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:33:12.860Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:34:32.252Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:34:43.772Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:34:59.607Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:36:37.875Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:38:25.421Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:38:43.174Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:38:53.464Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:39:07.192Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:39:17.353Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:40:32.633Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:41:28.036Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:41:59.968Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:42:13.171Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:42:30.738Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:43:25.633Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:44:09.974Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:44:20.269Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:44:30.130Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:44:38.871Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:44:52.788Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:45:16.484Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:46:11.104Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:47:38.745Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:47:59.753Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:48:47.495Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:49:44.618Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:49:54.654Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:50:38.105Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:50:49.647Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:52:09.695Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:52:34.471Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:52:45.742Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:53:05.018Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:54:24.783Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-14T23:54:35.503Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:16:12.398Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:17:08.740Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:17:16.103Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:17:22.974Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:17:31.175Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:21:01.073Z",
+        "feature": "api",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:25:34.575Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:30:48.468Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:31:00.547Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:31:10.778Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:31:24.997Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:31:34.712Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:31:58.477Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:32:11.569Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:32:19.094Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:32:53.069Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:33:07.615Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:33:17.044Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:33:41.731Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-15T22:34:04.411Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-17T05:35:16.933Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-17T05:36:26.782Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-17T06:41:01.648Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-17T06:41:39.425Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-17T06:41:51.562Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:13:33.782Z",
+        "feature": "A4",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:13:52.920Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:14:59.369Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:15:20.634Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:20:15.188Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:20:28.375Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:21:01.339Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:24:59.931Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:25:22.382Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:25:30.056Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:25:38.397Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:25:45.410Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:29:03.229Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:31:54.981Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:36:42.077Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:41:29.477Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:41:37.144Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:44:36.875Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:44:54.511Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:48:03.113Z",
+        "feature": "A4",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:48:27.095Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:48:57.346Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:49:17.091Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:49:53.999Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:50:32.266Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T17:50:41.275Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T18:00:29.441Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T18:00:58.323Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T18:01:13.995Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:02:37.242Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:02:56.804Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:03:26.354Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:03:41.049Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:03:53.995Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:04:21.817Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:30:35.551Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:31:13.035Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:43:39.492Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:44:10.579Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:51:57.381Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:53:08.595Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:56:33.897Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T22:57:05.681Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T23:03:57.312Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-02-19T23:07:29.474Z",
+        "feature": "lecture_guide",
+        "phase": "do",
+        "action": "updated"
+      }
+    ]
+  }
+}

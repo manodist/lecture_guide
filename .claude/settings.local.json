@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vercel:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nchore: configure Vercel deployment and secure environment\n\n- Add .env to .gitignore to prevent API key exposure\n- Add temp/verification files to .gitignore\n- Clean up vercel.json: remove Netlify rewrites, add buildCommand/outputDirectory/framework\n- Fix unused variable TS error in gemini.ts\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nchore: update PDCA status\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nchore: test GitHub-Vercel auto deployment pipeline\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git commit --allow-empty -m \"$\\(cat <<''EOF''\nchore: verify GitHub auto-deploy pipeline\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+    "id": "sample-havruta-style",
+    "name": "하브루타 질문 중심 분석 (샘플)",
+    "description": "설명보다는 질문을 통해 학생의 사고를 확장하는 하브루타 스타일",
+    "sourceText": "이 작품은 일제 강점기 지식인의 고뇌를 다루고 있다. 주인공은 끊임없이 자아 성찰을 하며 부끄러움을 느낀다.",
+    "analysis": {
+        "pageType": "general",
+        "summary": "지식인의 뼈아픈 자아 성찰과 부끄러움의 미학",
+        "explanationStrategy": {
+            "coreConcept": "부끄러움은 나약함이 아니라 성찰의 시작이다",
+            "explanationSteps": [
+                "주인공이 부끄러움을 느끼는 상황 찾기",
+                "그 부끄러움의 원인이 개인적인지, 시대적인지 구분하기",
+                "오늘날 우리에게 필요한 부끄러움은 무엇인지 질문하기"
+            ]
+        },
+        "keyPoints": [
+            {
+                "title": "성찰의 매개체",
+                "description": "거울, 우물 등 자신을 비추는 사물이 중요하게 등장함",
+                "teacherTip": "학생들에게 자신을 비춰보는 물건이 있는지 물어보세요."
+            }
+        ],
+        "questions": [
+            {
+                "question": "주인공은 왜 자신을 부끄러워할까?",
+                "bestAnswer": "적극적으로 저항하지 못하고 안주하는 자신의 모습 때문에",
+                "explanation": "식민지 지식인의 무력감을 이해하고 자아 성찰의 과정을 파악함."
+            }
+        ],
+        "instructorScript": "자, 여러분. 부끄러움이란 감정은 언제 느낄까요? 단순히 실수했을 때일까요, 아니면 양심에 찔릴 때일까요?",
+        "lecturerGuide": {
+            "overview": "하브루타 대화로 내면의 성찰 이끌어내기",
+            "steps": [
+                {
+                    "phase": "도입",
+                    "instruction": "부끄러움에 대한 개인적 경험 나누기"
+                }
+            ],
+            "openingScript": "거울 속의 내 모습을 한참 바라본 적 있나요?"
+        },
+        "backgroundKnowledge": {
+            "title": "윤동주와 성찰",
+            "content": "윤동주는 끊임없이 자신을 부끄러워하며 순수한 자아를 지향했다."
+        },
+        "studentWorksheet": {
+            "keyConcepts": [
+                "성찰",
+                "부끄러움",
+                "지식인"
+            ]
+        },
+        "keywords": [
+            "자아성찰",
+            "부끄러움",
+            "지식인"
+        ]
+    }
+}

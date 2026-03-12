@@ -1,0 +1,589 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;400;700;900&family=Playfair+Display:ital,wght@0,900;1,900&family=Inter:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 글꼴과 유틸 인클루드 후 전역 스타일 변수와 기본 테마를 정의합니다. */
+:root {
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --bg-dark: #020617;
+  /* Even darker blue-black */
+  --card-dark: #0f172a;
+  --text-main: #f8fafc;
+  --text-muted: #64748b;
+  --accent: #6366f1;
+  /* PDF Indigo 포인트로 통일 */
+  --glass: rgba(15, 23, 42, 0.6);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-panel {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+}
+
+.canvas-container {
+  background: transparent;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: auto;
+  /* Changed to auto to allow scrolling if needed */
+  height: 100%;
+}
+
+/* TV & Presentation Optimization */
+@media (min-width: 1200px) {
+  .canvas-container {
+    padding: 20px;
+  }
+}
+
+.heading-magazine {
+  font-family: 'Playfair Display', serif;
+}
+
+.heading-modern {
+  font-family: 'Outfit', sans-serif;
+}
+
+.canvas-paper {
+  background: white;
+  color: #0f172a;
+  @apply h-auto w-auto mx-auto shadow-2xl;
+  padding: 0;
+  border-radius: 2px;
+  position: relative;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  container-name: paper;
+}
+
+/* PDF/PPTX 가상 종이 공통 스타일 */
+.paper-mockup {
+  @apply h-auto w-auto mx-auto bg-white shadow-2xl border border-slate-200;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  container-name: paper;
+}
+
+.pdf-container {
+  @apply flex-1 overflow-auto w-full h-full flex flex-col items-center;
+}
+
+.canvas-paper-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Container-relative Typography & Spacing */
+@container paper (min-width: 0px) {
+  .canvas-header {
+    padding-bottom: 1.4cqw;
+    margin-bottom: 2.6cqw;
+  }
+
+  .canvas-footer {
+    margin-top: auto;
+    padding-top: 1.4cqw;
+  }
+
+  .text-dynamic-xs {
+    font-size: 1.3cqw;
+  }
+
+  .text-dynamic-sm {
+    font-size: 1.55cqw;
+  }
+
+  .text-dynamic-base {
+    font-size: 1.9cqw;
+  }
+
+  .text-dynamic-lg {
+    font-size: 2.35cqw;
+  }
+
+  .text-dynamic-xl {
+    font-size: 3cqw;
+  }
+
+  .gap-dynamic-sm {
+    gap: 1.5cqw;
+  }
+
+  .gap-dynamic-base {
+    gap: 2.5cqw;
+  }
+
+  .gap-dynamic-lg {
+    gap: 4cqw;
+  }
+
+  .p-dynamic-base {
+    padding: 2.4cqw;
+  }
+
+  .p-dynamic-lg {
+    padding: 4cqw;
+  }
+}
+
+/* A4 워크시트 프리미엄 잡지 스타일 최적화 🎨🐟🚀 */
+.handout-content-fit {
+  --handout-accent: #6366f1;
+  --handout-bg-soft: #f8fafc;
+  --handout-border: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5cqw;
+  overflow: hidden;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.handout-content-fit section {
+  margin-bottom: 0 !important;
+  position: relative;
+}
+
+/* 잡지 스타일 인용구 */
+.handout-quote {
+  padding-left: 2cqw;
+  border-left: 0.4cqw solid var(--handout-accent);
+  font-style: italic;
+  color: theme('colors.slate.600');
+}
+
+/* 질문 카드 스타일 */
+.handout-q-card {
+  background: var(--handout-bg-soft);
+  border: 0.1cqw solid var(--handout-border);
+  border-radius: 1cqw;
+  padding: 1.5cqw;
+  transition: all 0.2s ease;
+}
+
+.handout-q-card:hover {
+  border-color: var(--handout-accent);
+  background: theme('colors.emerald.50/60');
+}
+
+.canvas-paper-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.canvas-paper-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+.canvas-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom right, rgba(255, 255, 255, 0.8), transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media print {
+  .canvas-paper::before {
+    display: none !important;
+  }
+}
+
+.paper-shell-container,
+.paper-shell-container,
+.pdf-container {
+  @apply relative w-full h-full flex flex-col items-center justify-start py-4 sm:py-8 overflow-auto scroll-thin bg-slate-900/40;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  /* Hide unnecessary UI elements */
+  .no-print,
+  .app-header,
+  .app-footer,
+  .app-sidebar,
+  .app-floating-controls,
+  .app-navigation-pill,
+  .insight-panel-container,
+  .system-activity-container,
+  .zen-pane:not(:has(.print-content)),
+  .no-print-shell {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .print-content,
+  .print-content * {
+    visibility: visible !important;
+  }
+
+  .print-content {
+    display: block !important;
+    width: 210mm !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    transform: none !important;
+    background: white !important;
+    box-shadow: none !important;
+    position: relative !important;
+  }
+
+  .print-page-break {
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  main,
+  .analysis-canvas-container,
+  .canvas-viewport,
+  .app-main {
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    height: auto !important;
+  }
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+.scroll-thin:hover::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #f43f5e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* App Layout Structure */
+.app-container {
+  @apply flex flex-col h-screen w-screen bg-[#010413] text-white overflow-hidden font-sans;
+  --split-percent: 50%;
+  --analysis-width: 50%;
+}
+
+.app-header {
+  @apply w-full h-16 bg-slate-950/90 backdrop-blur-xl border-b border-white/5 flex items-center justify-center shrink-0 z-50 px-6 relative;
+}
+
+.app-main {
+  @apply w-full relative flex overflow-hidden bg-slate-900/20 min-h-0;
+  height: calc(100vh - 112px);
+}
+
+.app-footer {
+  @apply w-full h-12 bg-slate-950/90 backdrop-blur-xl border-t border-white/5 flex items-center justify-center shrink-0 z-50 px-6;
+}
+
+.floating-controls {
+  @apply flex items-center gap-2 px-3 py-1 bg-white/5 backdrop-blur-md border border-white/10 rounded-full scale-90;
+}
+
+.floating-nav {
+  @apply flex items-center gap-3 px-3 py-1 bg-white/5 backdrop-blur-md border border-white/10 rounded-full scale-90;
+}
+
+.view-mode-pill {
+  @apply flex bg-white/5 p-1 rounded-full border border-white/10;
+}
+
+.analysis-heading {
+  @apply flex items-center gap-2.5 font-black text-[11px] tracking-[0.3em] text-white/30 uppercase heading-modern transition-all duration-300;
+}
+
+/* Dynamic Width Classes for App.tsx */
+.analysis-title-column {
+  width: calc(100% - var(--split-percent));
+}
+
+.analysis-title-column-full {
+  width: 100%;
+}
+
+.source-title-column {
+  width: var(--split-percent);
+}
+
+.control-btn {
+  @apply flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-bold transition-all active:scale-95 whitespace-nowrap;
+}
+
+.control-btn-primary {
+  @apply control-btn bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/20;
+}
+
+.control-btn-secondary {
+  @apply control-btn bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10;
+}
+
+.control-btn-ghost {
+  @apply p-2 rounded-xl text-slate-400 hover:text-white hover:bg-white/5 transition-all;
+}
+
+/* AnalysisCanvas Dynamic Scale Styles */
+.analysis-standby-card {
+  @apply aspect-[1/1.414] bg-white shadow-2xl relative flex flex-col overflow-hidden origin-top transition-all duration-200 ease-out;
+
+  /* Use CSS variable for dynamic scaling */
+  width: calc(90% * var(--zoom-scale, 1));
+  max-width: 2480px;
+  max-height: 3508px;
+}
+
+.analysis-result-card {
+  @apply relative shadow-2xl bg-white origin-top flex-shrink-0 transition-transform duration-200 ease-out;
+  @apply print:shadow-none print:bg-transparent print:w-full print:h-full print:transform-none print:m-0 print:p-0;
+
+  width: 210mm;
+  height: 297mm;
+  /* Use CSS variable for transform scale */
+  transform: scale(var(--result-scale, 1));
+}
+
+.zen-pane {
+  @apply relative flex flex-col h-full overflow-hidden transition-all duration-300 min-h-0 min-w-0;
+}
+
+.zen-pane.resizing {
+  @apply transition-none shadow-2xl z-30;
+  transition: none !important;
+}
+
+.paper-shell-container,
+.pdf-container {
+  @apply relative w-full h-full flex flex-col items-center justify-start py-4 sm:py-8 overflow-auto scroll-thin bg-slate-900/40;
+}
+
+.zen-divider {
+  @apply w-[2px] h-full bg-indigo-500/20 relative z-20 cursor-col-resize transition-all duration-300;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+
+.zen-divider.active {
+  @apply bg-indigo-500 scale-x-150 transition-none;
+}
+
+.zen-divider:hover {
+  @apply bg-indigo-500/60;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+}
+
+.zen-divider::after {
+  content: '';
+  @apply absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-12 bg-white/5 backdrop-blur-md border border-white/10 rounded-full opacity-0 transition-opacity;
+}
+
+.zen-divider:hover::after {
+  @apply opacity-100;
+}
+
+.zen-divider::before {
+  content: '';
+  @apply absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[2px] h-6 bg-indigo-400 rounded-full;
+  box-shadow: 0 0 8px rgba(129, 140, 248, 0.6);
+}
+
+.paper-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%);
+  border-radius: full;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer-pill {
+  0% {
+    transform: translateX(-150%);
+  }
+
+  50% {
+    transform: translateX(150%);
+  }
+
+  100% {
+    transform: translateX(150%);
+  }
+}
+
+.animate-shimmer-pill {
+  @apply absolute inset-0 opacity-20 pointer-events-none;
+  background: linear-gradient(90deg, transparent, white, transparent);
+  animation: shimmer-pill 3s infinite ease-in-out;
+}
+
+@keyframes pulse-subtle {
+  0% {
+    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4);
+    transform: scale(1);
+  }
+
+  50% {
+    box-shadow: 0 0 0 20px rgba(99, 102, 241, 0);
+    transform: scale(1.02);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0);
+    transform: scale(1);
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 4s infinite ease-in-out;
+}
+
+/* 세로 화면 최적화: 폰트 및 간격 동적 축소 */
+@media (max-height: 950px) {
+  :root {
+    font-size: 14.2px;
+  }
+
+  .canvas-paper {
+    padding: 1.1rem !important;
+  }
+}
+
+@media (max-height: 850px) {
+  :root {
+    font-size: 13.5px;
+  }
+
+  .canvas-paper {
+    padding: 1rem !important;
+  }
+
+  section {
+    margin-bottom: 0.4rem !important;
+  }
+}
+
+@media (max-height: 750px) {
+  :root {
+    font-size: 12.5px;
+  }
+
+  .canvas-paper {
+    padding: 0.75rem !important;
+  }
+
+  section {
+    margin-bottom: 0.2rem !important;
+  }
+}
+
+.bkit-badge {
+  @apply px-3 py-1 text-[10px] font-black tracking-widest uppercase rounded-full border shadow-sm;
+}
+
+/* Analysis Engine Scan Animation */
+@keyframes scan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animate-scan {
+  animation: scan 2s linear infinite;
+}
+
+/* Custom Scrollbar Utilities */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
