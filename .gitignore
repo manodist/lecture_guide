@@ -34,3 +34,6 @@ print_verification.pdf
 verify_print_layout.js
 
 .vercel
+.env*.local
+
+.netlify

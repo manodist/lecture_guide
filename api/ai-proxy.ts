@@ -6,9 +6,12 @@ export const config = {
 };
 
 const MODEL_FALLBACK_CHAIN = [
-  'gemini-2.5-flash',
+  "gemini-3.1-flash-lite-preview",  // 500 RPD (가장 넉넉)
+  "gemini-3.1-flash-lite",          // 500 RPD (가장 넉넉)
+  "gemini-3-flash",          // 20 RPD
+  "gemini-2.5-flash",                // 20 RPD
   'gemini-2.5-flash-lite',
-  'gemini-2.0-flash',
+
 ];
 
 const SAFETY_SETTINGS = [

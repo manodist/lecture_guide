@@ -11,9 +11,12 @@ const DEFAULT_MODEL = 'gemini-2.5-flash';
 
 // AI 모델들이 줄지어 대기 중이에요. 하나가 안 되면 다음 모델이 출동합니다!
 const MODEL_FALLBACK_CHAIN = [
-  'gemini-2.5-flash',
+  "gemini-3.1-flash-lite-preview",  // 500 RPD (가장 넉넉)
+  "gemini-3.1-flash-lite",          // 500 RPD (가장 넉넉)
+  "gemini-3-flash",          // 20 RPD
+  "gemini-2.5-flash",                // 20 RPD
   'gemini-2.5-flash-lite',
-  'gemini-2.0-flash',
+
 ];
 
 // AI가 위험하거나 부적절한 답변을 하지 않도록 안전 등급을 설정합니다.
